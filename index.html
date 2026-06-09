@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.title">Корпоративный мессенджер — справка для сотрудников | АО «ГЭС КОНСТРАКШ»</title>
+  <meta name="description" content="Справочная страница о корпоративном мессенджере АО «ГЭС КОНСТРАКШ»: что это, возможности, как пользоваться и как установить на ПК и мобильные устройства. gescons.ru">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__brand">
+        <img src="images/company-logo.svg" data-i18n-alt="alt.company" alt="АО ГЭС КОНСТРАКШ" class="company" width="104" height="27">
+      </a>
+      <ul class="nav__links">
+        <li><a href="#about" data-i18n="nav.about">Что это</a></li>
+        <li><a href="#features" data-i18n="nav.features">Возможности</a></li>
+        <li><a href="guides/index.html" data-i18n="nav.guides">Инструкции</a></li>
+        <li><a href="#usage" data-i18n="nav.usage">Как пользоваться</a></li>
+        <li><a href="#install" data-i18n="nav.install">Установка</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">Вопросы</a></li>
+      </ul>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-switch__btn active" data-lang="ru" aria-pressed="true" title="Русский">
+          <svg class="lang-switch__flag" viewBox="0 0 24 16" aria-hidden="true"><rect fill="#fff" width="24" height="5.33"/><rect fill="#0039A6" y="5.33" width="24" height="5.34"/><rect fill="#D52B1E" y="10.67" width="24" height="5.33"/></svg>
+        </button>
+        <button type="button" class="lang-switch__btn" data-lang="tr" aria-pressed="false" title="Türkçe">
+          <svg class="lang-switch__flag" viewBox="0 0 24 16" aria-hidden="true"><rect fill="#E30A17" width="24" height="16"/><circle cx="9.2" cy="8" r="3.2" fill="#fff"/><circle cx="10" cy="8" r="2.5" fill="#E30A17"/><polygon fill="#fff" points="14.5,8 15.8,8.9 15.3,7.4 16.6,6.4 15,6.3 14.5,4.8 14,6.3 12.4,6.4 13.7,7.4 13.2,8.9"/></svg>
+        </button>
+        <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false" title="English">
+          <svg class="lang-switch__flag" viewBox="0 0 24 16" aria-hidden="true"><rect fill="#012169" width="24" height="16"/><path fill="#fff" d="M0 0l24 16M24 0L0 16" stroke="#fff" stroke-width="2.5"/><path fill="none" stroke="#C8102E" stroke-width="1.5" d="M0 0l24 16M24 0L0 16"/><path fill="#C8102E" d="M10 0h4v16h-4zM0 6h24v4H0z"/><path fill="#fff" d="M11 0h2v16h-2zM0 7h24v2H0z"/></svg>
+        </button>
+      </div>
+      <a class="nav__cta gradient-bg" href="https://chat.gescons.ru" target="_blank" rel="noopener" data-i18n="nav.open">Открыть мессенджер</a>
+      <button class="nav__burger" id="burger" type="button" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav__mobile" id="mobileNav">
+      <a href="#about" data-i18n="nav.about">Что это</a>
+      <a href="#features" data-i18n="nav.features">Возможности</a>
+      <a href="guides/index.html" data-i18n="nav.guides">Инструкции</a>
+      <a href="#usage" data-i18n="nav.usage">Как пользоваться</a>
+      <a href="#install" data-i18n="nav.install">Установка</a>
+      <a href="#faq" data-i18n="nav.faq">Вопросы</a>
+      <div class="lang-switch lang-switch--mobile" role="group">
+        <button type="button" class="lang-switch__btn active" data-lang="ru" aria-pressed="true"><svg class="lang-switch__flag" viewBox="0 0 24 16" aria-hidden="true"><rect fill="#fff" width="24" height="5.33"/><rect fill="#0039A6" y="5.33" width="24" height="5.34"/><rect fill="#D52B1E" y="10.67" width="24" height="5.33"/></svg></button>
+        <button type="button" class="lang-switch__btn" data-lang="tr" aria-pressed="false"><svg class="lang-switch__flag" viewBox="0 0 24 16" aria-hidden="true"><rect fill="#E30A17" width="24" height="16"/><circle cx="9.2" cy="8" r="3.2" fill="#fff"/><circle cx="10" cy="8" r="2.5" fill="#E30A17"/><polygon fill="#fff" points="14.5,8 15.8,8.9 15.3,7.4 16.6,6.4 15,6.3 14.5,4.8 14,6.3 12.4,6.4 13.7,7.4 13.2,8.9"/></svg></button>
+        <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false"><svg class="lang-switch__flag" viewBox="0 0 24 16" aria-hidden="true"><rect fill="#012169" width="24" height="16"/><path fill="#fff" d="M0 0l24 16M24 0L0 16" stroke="#fff" stroke-width="2.5"/><path fill="none" stroke="#C8102E" stroke-width="1.5" d="M0 0l24 16M24 0L0 16"/><path fill="#C8102E" d="M10 0h4v16h-4zM0 6h24v4H0z"/><path fill="#fff" d="M11 0h2v16h-2zM0 7h24v2H0z"/></svg></button>
+      </div>
+      <a href="https://chat.gescons.ru" target="_blank" rel="noopener" data-i18n="nav.open">Открыть мессенджер</a>
+    </nav>
+  </header>
+
+  <section class="hero hero--doc">
+    <div class="hero__grid-bg"></div>
+    <div class="hero__blob hero__blob--1"></div>
+    <div class="hero__blob hero__blob--2"></div>
+    <div class="hero__inner hero__inner--center">
+      <div class="hero__content reveal" style="max-width: 720px; margin: 0 auto; text-align: center;">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          <span data-i18n="hero.badge">Справка для сотрудников · gescons.ru</span>
+        </div>
+        <div class="hero__messenger-logo" aria-hidden="true">
+          <img src="images/mattermost-logo.svg" data-i18n-alt="alt.messenger" alt="Корпоративный мессенджер" width="144" height="144" decoding="async">
+        </div>
+        <h1 class="hero__title" data-i18n-html="hero.title">Корпоративный <span class="gradient-text">мессенджер</span></h1>
+        <p class="hero__subtitle" style="max-width: 640px; margin-left: auto; margin-right: auto;" data-i18n="hero.subtitle">
+          Здесь собрана информация для работников АО «ГЭС КОНСТРАКШ»: что представляет собой внутренний мессенджер,
+          какие у него возможности, как им пользоваться в работе и как установить на компьютер или телефон.
+        </p>
+        <div class="hero__toc reveal">
+          <a href="#about" class="hero__toc-link" data-i18n="hero.toc.about">Что это</a>
+          <a href="#features" class="hero__toc-link" data-i18n="hero.toc.features">Возможности</a>
+          <a href="guides/index.html" class="hero__toc-link" data-i18n="nav.guides">Инструкции</a>
+          <a href="#usage" class="hero__toc-link" data-i18n="hero.toc.usage">Как пользоваться</a>
+          <a href="#install" class="hero__toc-link" data-i18n="hero.toc.install">Установка</a>
+        </div>
+        <div class="hero__actions" style="justify-content: center;">
+          <a class="btn-primary gradient-bg" href="https://chat.gescons.ru" target="_blank" rel="noopener" data-i18n="hero.btn.browser">Открыть в браузере</a>
+          <a class="btn-outline" href="#install" data-i18n="hero.btn.download">Скачать приложение</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--about" id="about">
+    <div class="about reveal">
+      <div class="about__content">
+        <span class="section__label" data-i18n="about.label">Что это</span>
+        <h2 class="section__title" data-i18n-html="about.title">Что такое <span class="gradient-text">корпоративный мессенджер</span></h2>
+        <p class="about__text" data-i18n-html="about.p1">Это внутренний сервис обмена сообщениями компании — аналог привычных мессенджеров, но развёрнутый на серверах АО «ГЭС КОНСТРАКШ» и доступный <strong>только сотрудникам</strong>.</p>
+        <p class="about__text" data-i18n="about.p2">В мессенджере ведут переписку по проектам и объектам, согласуют документы, обмениваются файлами и оперативно связываются с коллегами из офиса и со стройплощадок. Данные не покидают инфраструктуру компании.</p>
+        <p class="about__text" data-i18n-html="about.p3">Вход — по <strong>корпоративной учётной записи</strong> (логин и пароль, как на рабочем компьютере или в почте). В поле «Логин» можно указать почту целиком (<em>ivanov@gescons.ru</em>) или короткий логин без домена (<em>ivanov</em>) — оба варианта поддерживаются. Адрес мессенджера: <a href="https://chat.gescons.ru" class="link-accent" target="_blank" rel="noopener">chat.gescons.ru</a>. Официальный сайт компании: <a href="https://www.gescons.ru" class="link-accent" target="_blank" rel="noopener">www.gescons.ru</a>.</p>
+      </div>
+      <div class="about__highlights">
+        <article class="about__card">
+          <div class="about__card-icon" aria-hidden="true">
+            <img src="images/icons/icon-shield.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+          </div>
+          <h3 data-i18n="about.c1.title">Только внутри компании</h3>
+          <p data-i18n="about.c1.text">Доступ только сотрудникам по учётной записи компании.</p>
+        </article>
+        <article class="about__card">
+          <div class="about__card-icon" aria-hidden="true">
+            <img src="images/icons/icon-building.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+          </div>
+          <h3 data-i18n="about.c2.title">Объекты и подразделения</h3>
+          <p data-i18n="about.c2.text">Отдельные каналы под стройки, ПТО, смету и офисные службы.</p>
+        </article>
+        <article class="about__card">
+          <div class="about__card-icon" aria-hidden="true">
+            <img src="images/icons/icon-devices.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+          </div>
+          <h3 data-i18n="about.c3.title">ПК и мобильные</h3>
+          <p data-i18n="about.c3.text">Работа из браузера, с рабочего компьютера и с телефона на объекте.</p>
+        </article>
+        <article class="about__card">
+          <div class="about__card-icon" aria-hidden="true">
+            <img src="images/icons/icon-documents.svg" alt="" width="48" height="48" loading="lazy" decoding="async">
+          </div>
+          <h3 data-i18n="about.c4.title">Файлы в контексте</h3>
+          <p data-i18n="about.c4.text">Чертежи, акты и фото — в обсуждении, без потери в почте.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="reveal">
+      <span class="section__label" data-i18n="features.label">Возможности</span>
+      <h2 class="section__title" data-i18n-html="features.title">Что можно делать <span class="gradient-text">в мессенджере</span></h2>
+      <p class="section__desc" data-i18n="features.desc">Основные функции, которые используют сотрудники в ежедневной работе.</p>
+    </div>
+    <div class="features__grid">
+      <article class="feature-card reveal">
+        <div class="feature-card__icon"><img src="images/icons/icon-chat.svg" alt="" width="48" height="48" loading="lazy" decoding="async"></div>
+        <h3 data-i18n="features.f1.title">Личные и групповые чаты</h3>
+        <p data-i18n="features.f1.text">Переписка один на один и в команде, в том числе с голосовыми сообщениями.</p>
+        <a href="guides/chats.html" class="feature-card__more" data-i18n="features.more">Подробнее →</a>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-card__icon"><img src="images/icons/icon-building.svg" alt="" width="48" height="48" loading="lazy" decoding="async"></div>
+        <h3 data-i18n="features.f2.title">Каналы по объектам</h3>
+        <p data-i18n="features.f2.text">Тематические каналы: объект, подразделение, проект — без смешения разных тем.</p>
+        <a href="guides/channels.html" class="feature-card__more" data-i18n="features.more">Подробнее →</a>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-card__icon"><img src="images/icons/icon-phone.svg" alt="" width="48" height="48" loading="lazy" decoding="async"></div>
+        <h3 data-i18n="features.f7.title">Звонки</h3>
+        <p data-i18n="features.f7.text">Голосовые и видеозвонки, демонстрация экрана — из чата или канала, без сторонних сервисов.</p>
+        <a href="guides/calls.html" class="feature-card__more" data-i18n="features.more">Подробнее →</a>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-card__icon"><img src="images/icons/icon-documents.svg" alt="" width="48" height="48" loading="lazy" decoding="async"></div>
+        <h3 data-i18n="features.f3.title">Обмен файлами</h3>
+        <p data-i18n="features.f3.text">Прикрепление PDF, чертежей, фото с площадки и поиск по переписке.</p>
+        <a href="guides/files.html" class="feature-card__more" data-i18n="features.more">Подробнее →</a>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-card__icon"><img src="images/icons/icon-bell.svg" alt="" width="48" height="48" loading="lazy" decoding="async"></div>
+        <h3 data-i18n="features.f4.title">Уведомления</h3>
+        <p data-i18n="features.f4.text">Упоминания @имя, настройка оповещений — важные сообщения не теряются.</p>
+        <a href="guides/mentions.html" class="feature-card__more" data-i18n="features.more">Подробнее →</a>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-card__icon"><img src="images/icons/icon-shield.svg" alt="" width="48" height="48" loading="lazy" decoding="async"></div>
+        <h3 data-i18n="features.f5.title">Безопасность</h3>
+        <p data-i18n="features.f5.text">Шифрование, аудит действий, вход через корпоративный логин и пароль.</p>
+      </article>
+      <article class="feature-card reveal">
+        <div class="feature-card__icon"><img src="images/icons/icon-mobile.svg" alt="" width="48" height="48" loading="lazy" decoding="async"></div>
+        <h3 data-i18n="features.f6.title">Мобильный доступ</h3>
+        <p data-i18n="features.f6.text">Приложения для iOS и Android — связь с объектом при слабом Wi‑Fi через мобильную сеть.</p>
+      </article>
+    </div>
+    <div class="reveal" style="margin-top: 48px;">
+      <span class="section__label" data-i18n="guides.preview.label">Подробнее</span>
+      <h2 class="section__title" data-i18n-html="guides.preview.title">Инструкции по <span class="gradient-text">возможностям</span></h2>
+      <p class="section__desc" data-i18n="guides.preview.desc">Развёрнутые материалы: чаты, каналы, треды, уведомления и файлы — с примерами для стройки и офиса.</p>
+      <div class="guides-preview__grid">
+        <div class="guides-preview__card">
+          <h3 data-i18n="guides.hub.card.chats">Личные и групповые чаты</h3>
+          <p data-i18n="guides.hub.card.chats.desc">Переписка один на один и с несколькими коллегами.</p>
+          <a href="guides/chats.html" data-i18n="features.more">Подробнее →</a>
+        </div>
+        <div class="guides-preview__card">
+          <h3 data-i18n="guides.hub.card.channels">Каналы</h3>
+          <p data-i18n="guides.hub.card.channels.desc">Общие пространства по объекту и подразделению.</p>
+          <a href="guides/channels.html" data-i18n="features.more">Подробнее →</a>
+        </div>
+        <div class="guides-preview__card">
+          <h3 data-i18n="guides.hub.card.calls">Звонки</h3>
+          <p data-i18n="guides.hub.card.calls.desc">Голос, видео и демонстрация экрана.</p>
+          <a href="guides/calls.html" data-i18n="features.more">Подробнее →</a>
+        </div>
+        <div class="guides-preview__card">
+          <h3 data-i18n="guides.hub.card.threads">Треды (темы)</h3>
+          <p data-i18n="guides.hub.card.threads.desc">Обсуждение одного вопроса в канале.</p>
+          <a href="guides/threads.html" data-i18n="features.more">Подробнее →</a>
+        </div>
+        <div class="guides-preview__card">
+          <h3 data-i18n="guides.hub.card.mentions">Упоминания</h3>
+          <p data-i18n="guides.hub.card.mentions.desc">@имя и настройки оповещений.</p>
+          <a href="guides/mentions.html" data-i18n="features.more">Подробнее →</a>
+        </div>
+        <div class="guides-preview__card">
+          <h3 data-i18n="guides.hub.card.files">Файлы</h3>
+          <p data-i18n="guides.hub.card.files.desc">Вложения, чертежи и большие файлы.</p>
+          <a href="guides/files.html" data-i18n="features.more">Подробнее →</a>
+        </div>
+      </div>
+      <p style="margin-top: 28px; text-align: center;">
+        <a href="guides/index.html" class="btn-outline" data-i18n="guides.preview.link">Все инструкции</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="usage">
+    <div class="reveal">
+      <span class="section__label" data-i18n="usage.label">Инструкция</span>
+      <h2 class="section__title" data-i18n-html="usage.title">Как <span class="gradient-text">пользоваться</span></h2>
+      <p class="section__desc" data-i18n="usage.desc">Краткий порядок действий для сотрудника с уже выданным доступом.</p>
+    </div>
+    <ol class="usage-list reveal">
+      <li class="usage-item">
+        <span class="usage-item__num gradient-bg">1</span>
+        <div>
+          <h3 data-i18n="usage.s1.title">Войдите в систему</h3>
+          <p data-i18n-html="usage.s1.p1">Откройте <a href="https://chat.gescons.ru" class="link-accent" target="_blank" rel="noopener">chat.gescons.ru</a> в браузере или запустите установленное приложение.</p>
+          <p data-i18n-html="usage.s1.p2"><strong>Логин:</strong> корпоративная почта целиком (<em>фамилия@gescons.ru</em>) <em>или</em> короткий логин без @gescons.ru (<em>фамилия</em>) — используйте тот формат, который у вас принят для входа на ПК и в почту.</p>
+          <p data-i18n-html="usage.s1.p3"><strong>Пароль:</strong> тот же, что для входа в Windows / корпоративную почту. Не подходит — обратитесь в ИТ (<a href="mailto:it@gescons.ru" class="link-accent">it@gescons.ru</a>).</p>
+        </div>
+      </li>
+      <li class="usage-item">
+        <span class="usage-item__num gradient-bg">2</span>
+        <div>
+          <h3 data-i18n="usage.s2.title">Найдите нужные каналы</h3>
+          <p data-i18n-html="usage.s2.text">В боковом меню — каналы вашего подразделения, объекта и проекта. Если канала нет, обратитесь к руководителю проекта или в канал <strong>IT</strong>.</p>
+        </div>
+      </li>
+      <li class="usage-item">
+        <span class="usage-item__num gradient-bg">3</span>
+        <div>
+          <h3 data-i18n="usage.s3.title">Общайтесь и прикрепляйте файлы</h3>
+          <p data-i18n-html="usage.s3.text">Пишите сообщения, отвечайте в тредах, прикрепляйте документы и фото. Для срочного внимания используйте <strong>@упоминание</strong> коллеги.</p>
+        </div>
+      </li>
+      <li class="usage-item">
+        <span class="usage-item__num gradient-bg">4</span>
+        <div>
+          <h3 data-i18n="usage.s4.title">Настройте уведомления</h3>
+          <p data-i18n="usage.s4.text">В профиле выберите, как получать оповещения: в приложении, по почте или только для упоминаний — чтобы не пропустить важное на объекте.</p>
+        </div>
+      </li>
+      <li class="usage-item">
+        <span class="usage-item__num gradient-bg">5</span>
+        <div>
+          <h3 data-i18n="usage.s5.title">Нет доступа?</h3>
+          <p data-i18n-html="usage.s5.text">Напишите на <a href="mailto:it@gescons.ru" class="link-accent">it@gescons.ru</a> или в канал <strong>IT</strong> в мессенджере. ИТ создаст учётную запись в течение одного рабочего дня.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" id="install">
+    <div class="reveal">
+      <span class="section__label" data-i18n="install.label">Установка</span>
+      <h2 class="section__title" data-i18n-html="install.title">Как <span class="gradient-text">установить</span></h2>
+      <p class="section__desc section__desc--wide" data-i18n-html="install.desc">Десктопное приложение даёт быстрый доступ с рабочего компьютера без открытия браузера. При первом запуске укажите адрес сервера: <strong>chat.gescons.ru</strong>.</p>
+    </div>
+    <h3 class="install__subtitle reveal" data-i18n="install.desktop">Приложения для компьютера</h3>
+    <div class="install-grid reveal">
+      <article class="install-card">
+        <div class="install-card__icon install-card__icon--windows" aria-hidden="true">
+          <img src="images/platforms/platform-windows.svg" alt="" width="40" height="40" loading="lazy" decoding="async">
+        </div>
+        <h4 class="install-card__title">Windows</h4>
+        <p class="install-card__req" data-i18n="install.win.req">Windows 10 и новее</p>
+        <p class="install-card__ver">v6.2.0</p>
+        <a href="downloads/mattermost-desktop-6.2.0-win-x64.msi" class="install-card__btn gradient-bg" download data-i18n="install.download">Скачать</a>
+      </article>
+      <article class="install-card">
+        <div class="install-card__icon install-card__icon--mac" aria-hidden="true">
+          <img src="images/platforms/platform-apple.svg" alt="" width="40" height="40" loading="lazy" decoding="async">
+        </div>
+        <h4 class="install-card__title">macOS</h4>
+        <p class="install-card__req" data-i18n="install.mac.req">macOS 12 Monterey и новее</p>
+        <p class="install-card__ver">v6.2.0</p>
+        <a href="https://apps.apple.com/app/mattermost-desktop/id1614666244" class="install-card__btn gradient-bg" target="_blank" rel="noopener" data-i18n="install.download">Скачать</a>
+      </article>
+      <article class="install-card">
+        <div class="install-card__icon install-card__icon--linux" aria-hidden="true">
+          <img src="images/platforms/platform-linux.svg" alt="" width="40" height="40" loading="lazy" decoding="async">
+        </div>
+        <h4 class="install-card__title">Linux</h4>
+        <p class="install-card__req" data-i18n="install.linux.req">Ubuntu 22.04+, Fedora и аналоги</p>
+        <p class="install-card__ver">v6.2.0 · tar</p>
+        <a href="downloads/mattermost-desktop-6.2.0-linux-x64.tar" class="install-card__btn gradient-bg" download data-i18n="install.download">Скачать</a>
+      </article>
+    </div>
+    <h3 class="install__subtitle reveal" data-i18n="install.mobile">Мобильные приложения</h3>
+    <div class="install-grid install-grid--2 reveal">
+      <article class="install-card">
+        <div class="install-card__icon install-card__icon--ios" aria-hidden="true">
+          <img src="images/platforms/platform-ios.svg" alt="" width="40" height="40" loading="lazy" decoding="async">
+        </div>
+        <h4 class="install-card__title">iOS</h4>
+        <p class="install-card__req" data-i18n="install.ios.req">iPhone, iPad — App Store</p>
+        <p class="install-card__ver">Mattermost</p>
+        <a href="https://apps.apple.com/us/app/mattermost/id1257222717" class="install-card__btn gradient-bg" target="_blank" rel="noopener" data-i18n="install.download">Скачать</a>
+      </article>
+      <article class="install-card">
+        <div class="install-card__icon install-card__icon--android" aria-hidden="true">
+          <img src="images/platforms/platform-android.svg" alt="" width="40" height="40" loading="lazy" decoding="async">
+        </div>
+        <h4 class="install-card__title">Android</h4>
+        <p class="install-card__req" data-i18n="install.android.req">Google Play или APK от ИТ</p>
+        <p class="install-card__ver">Mattermost</p>
+        <a href="https://play.google.com/store/search?q=mattermost" class="install-card__btn gradient-bg" target="_blank" rel="noopener" data-i18n="install.download">Скачать</a>
+      </article>
+    </div>
+    <div class="install-web reveal">
+      <div class="install-web__inner">
+        <h3 data-i18n="install.web.title">Без установки — в браузере</h3>
+        <p data-i18n-html="install.web.text">Откройте <a href="https://chat.gescons.ru" class="link-accent" target="_blank" rel="noopener">chat.gescons.ru</a> и войдите корпоративным логином и паролем (почта или короткий логин — см. раздел «Как пользоваться»). Подходит, если установка приложения недоступна.</p>
+        <a href="https://chat.gescons.ru" class="btn-primary gradient-bg" target="_blank" rel="noopener" data-i18n="install.web.btn">Перейти в мессенджер</a>
+      </div>
+    </div>
+    <div class="install-note reveal">
+      <p data-i18n-html="install.note"><strong>После установки:</strong> при первом входе в приложении в поле «URL сервера» укажите <code>chat.gescons.ru</code></p>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="faq">
+    <div class="reveal" style="text-align: center; max-width: 640px; margin: 0 auto 48px;">
+      <span class="section__label" data-i18n="faq.label">FAQ</span>
+      <h2 class="section__title" data-i18n-html="faq.title">Частые <span class="gradient-text">вопросы</span></h2>
+    </div>
+    <div class="faq reveal">
+      <div class="faq__list">
+        <div class="faq-item">
+          <button class="faq-item__q" type="button"><span data-i18n="faq.q1">Что вводить в поле «Логин» при входе?</span><span class="faq-item__icon">+</span></button>
+          <div class="faq-item__a"><div class="faq-item__a-inner" data-i18n-html="faq.a1">Используйте те же данные, что для рабочего компьютера и корпоративной почты. Подойдёт полный адрес почты (<em>ivanov@gescons.ru</em>) или короткий логин без домена (<em>ivanov</em>). Пароль — корпоративный, как при входе в Windows. Если один вариант логина не принимается, попробуйте другой; при ошибке напишите в <a href="mailto:it@gescons.ru" class="link-accent">it@gescons.ru</a>.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__q" type="button"><span data-i18n="faq.q2">Можно ли использовать мессенджер на стройплощадке без Wi‑Fi?</span><span class="faq-item__icon">+</span></button>
+          <div class="faq-item__a"><div class="faq-item__a-inner" data-i18n="faq.a2">Да. Мобильное приложение работает через мобильный интернет и кэширует последние сообщения. Отправка произойдёт при восстановлении связи.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__q" type="button"><span data-i18n="faq.q3">Как организованы каналы по объектам?</span><span class="faq-item__icon">+</span></button>
+          <div class="faq-item__a"><div class="faq-item__a-inner" data-i18n="faq.a3">Для каждого объекта создаётся отдельный канал с подканалами: общий, субподрядчики, ПТО, охрана труда. Доступ назначает администратор проекта.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__q" type="button"><span data-i18n="faq.q4">Соответствует ли мессенджер требованиям ИБ компании?</span><span class="faq-item__icon">+</span></button>
+          <div class="faq-item__a"><div class="faq-item__a-inner" data-i18n-html="faq.a4">Сервис развёрнут на корпоративных серверах АО «ГЭС КОНСТРАКШ» и предназначен только для сотрудников. Официальный сайт компании: <a href="https://www.gescons.ru" class="link-accent" target="_blank" rel="noopener">www.gescons.ru</a>, мессенджер: <a href="https://chat.gescons.ru" class="link-accent" target="_blank" rel="noopener">chat.gescons.ru</a>. Переписка шифруется, ведётся аудит. Вход — через корпоративную учётную запись (Active Directory).</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__q" type="button"><span data-i18n="faq.q5">Можно ли прикреплять чертежи и тяжёлые файлы?</span><span class="faq-item__icon">+</span></button>
+          <div class="faq-item__a"><div class="faq-item__a-inner" data-i18n="faq.a5">Да, поддерживаются PDF, DWG и архивы в пределах лимита. Крупные файлы лучше выложить в корпоративное хранилище и отправить ссылку в чат.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__q" type="button"><span data-i18n="faq.q6">К кому обращаться при проблемах со входом или установкой?</span><span class="faq-item__icon">+</span></button>
+          <div class="faq-item__a"><div class="faq-item__a-inner" data-i18n-html="faq.a6">Канал <strong>IT</strong> в мессенджере — общий канал по ИТ-новостям, вопросам, задачам и проблемам (если уже есть доступ). Или почта ИТ-отдела: <a href="mailto:it@gescons.ru" class="link-accent">it@gescons.ru</a>.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="images/company-logo.svg" data-i18n-alt="alt.company" alt="АО ГЭС КОНСТРАКШ" class="company" width="104" height="27">
+          <p><span data-i18n="footer.desc">Справочная страница о корпоративном мессенджере для сотрудников АО «ГЭС КОНСТРАКШ».</span> <span data-i18n-html="footer.links"><a href="https://www.gescons.ru" class="link-accent" target="_blank" rel="noopener">www.gescons.ru</a> · <a href="https://chat.gescons.ru" class="link-accent" target="_blank" rel="noopener">chat.gescons.ru</a></span></p>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer.sections">Разделы</h4>
+          <ul>
+            <li><a href="#about" data-i18n="nav.about">Что это</a></li>
+            <li><a href="#features" data-i18n="nav.features">Возможности</a></li>
+            <li><a href="guides/index.html" data-i18n="footer.guides">Инструкции по возможностям</a></li>
+            <li><a href="#usage" data-i18n="nav.usage">Как пользоваться</a></li>
+            <li><a href="#install" data-i18n="nav.install">Установка</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer.service">Сервис</h4>
+          <ul>
+            <li><a href="https://chat.gescons.ru" target="_blank" rel="noopener" data-i18n="footer.open">Открыть мессенджер</a></li>
+            <li><a href="#install" data-i18n="footer.download">Скачать приложение</a></li>
+            <li><a href="#faq" data-i18n="footer.faq">Вопросы и ответы</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer.support">Поддержка</h4>
+          <ul>
+            <li><a href="mailto:it@gescons.ru">it@gescons.ru</a></li>
+            <li><a href="https://www.gescons.ru" target="_blank" rel="noopener" data-i18n="footer.companySite">www.gescons.ru</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy" data-i18n="footer.copy">© 2026 АО «ГЭС КОНСТРАКШ». Внутренний ресурс для сотрудников.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/i18n-guides.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

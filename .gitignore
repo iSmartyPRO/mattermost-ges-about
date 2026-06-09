@@ -1,0 +1,18 @@
+# Desktop installers (large binaries — host on server or release assets)
+downloads/*.msi
+downloads/*.tar
+downloads/*.exe
+downloads/*.dmg
+downloads/*.apk
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Logs
+*.log
